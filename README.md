@@ -6,7 +6,7 @@
 ---
 
 ## 🛠️ Technical Skills
-- 👨‍💻 **Programming Languages:** Java, Python, Kotlin, C, Matlab/Simulink, Rust *(currently learning)*  
+- 👨‍💻 **Programming Languages:** Java, Python, Kotlin, C, Matlab, Rust *(currently learning)*  
 - 🗄️ **Databases:** MySQL, PostgreSQL  
 - 📐 **Software Modelling Languages:** UML  
 - 🏢 **ERP Software:** Odoo (16.0 – 18.0)  
